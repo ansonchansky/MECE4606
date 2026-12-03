@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1">
+<rect x="0.0000in" y="0.0000in" width="11.4000in" height="2.4000in" fill="none" stroke-width="1" stroke="blue"/>
+<circle r="0.045in" cx="0.2000in" cy="1.2000in" fill="none" stroke-width="1" stroke="black"/>
+<circle r="0.045in" cx="11.2000in" cy="1.2000in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="5.6100in" y="2.1500in" width="0.09in" height="0.26in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="5.56125in" y="2.24250in" width="0.1875in" height="0.065in" fill="none" stroke-width="1" stroke="black"/>
+<text x="0.5000in" y="1.2000in" fill="red" >More Utensils</text>
+<rect x="0.0000in" y="2.5000in" width="11.4000in" height="2.4000in" fill="none" stroke-width="1" stroke="blue"/>
+<circle r="0.045in" cx="0.2000in" cy="3.7000in" fill="none" stroke-width="1" stroke="black"/>
+<circle r="0.045in" cx="11.2000in" cy="3.7000in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="5.6100in" y="4.6500in" width="0.09in" height="0.26in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="5.56125in" y="4.74250in" width="0.1875in" height="0.065in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="11.5000in" y="0.0000in" width="2.4000in" height="2.4000in" fill="none" stroke-width="1" stroke="blue"/>
+<text x="12.0000in" y="1.2000in" fill="red" >Digital Manufacturing</text>
+<rect x="11.50000in" y="1.15500in" width="0.26in" height="0.09in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="11.59250in" y="1.10625in" width="0.065in" height="0.1875in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="13.65000in" y="1.15500in" width="0.26in" height="0.09in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="13.74250in" y="1.10625in" width="0.065in" height="0.1875in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="12.6100in" y="2.1500in" width="0.09in" height="0.26in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="12.56125in" y="2.24250in" width="0.1875in" height="0.065in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="11.5000in" y="2.5000in" width="2.4000in" height="2.4000in" fill="none" stroke-width="1" stroke="blue"/>
+<rect x="11.50000in" y="3.65500in" width="0.26in" height="0.09in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="11.59250in" y="3.60625in" width="0.065in" height="0.1875in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="13.65000in" y="3.65500in" width="0.26in" height="0.09in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="13.74250in" y="3.60625in" width="0.065in" height="0.1875in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="12.6100in" y="4.6500in" width="0.09in" height="0.26in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="12.56125in" y="4.74250in" width="0.1875in" height="0.065in" fill="none" stroke-width="1" stroke="black"/>
+<rect x="0.0000in" y="5.0000in" width="11.8000in" height="2.8000in" fill="none" stroke-width="1" stroke="blue"/>
+<circle r="0.045in" cx="0.2000in" cy="6.4000in" fill="none" stroke-width="1" stroke="black"/>
+<circle r="0.045in" cx="11.6000in" cy="6.4000in" fill="none" stroke-width="1" stroke="black"/>
+<circle r="0.045in" cx="5.9000in" cy="5.2000in" fill="none" stroke-width="1" stroke="black"/>
+<circle r="0.045in" cx="5.9000in" cy="7.6000in" fill="none" stroke-width="1" stroke="black"/>
+</svg>
